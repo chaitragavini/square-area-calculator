@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/square-area-calculator/static/css/main.e6c13ad2.css",
+    "main.js": "/square-area-calculator/static/js/main.d76c937d.js",
+    "static/js/453.99e32122.chunk.js": "/square-area-calculator/static/js/453.99e32122.chunk.js",
+    "index.html": "/square-area-calculator/index.html",
+    "main.e6c13ad2.css.map": "/square-area-calculator/static/css/main.e6c13ad2.css.map",
+    "main.d76c937d.js.map": "/square-area-calculator/static/js/main.d76c937d.js.map",
+    "453.99e32122.chunk.js.map": "/square-area-calculator/static/js/453.99e32122.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.d76c937d.js"
+  ]
+}
